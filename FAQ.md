@@ -1,0 +1,91 @@
+# General
+
+## What is this bot?
+
+Well, like the `README` says: it's a bot that keeps a log of players who joined and left for Minecraft: Bedrock Edition Realms. The `README` has more information about that, though.
+
+## How does it work?
+
+(For reference: the bot currently is *temporarily* using the "Realms" method due to a bug with the "Clubs" method. Microsoft needs to fix it so the list of players actually correctly shows who's online and offline.)
+
+Well:
+- The "Clubs" method uses the fact that all Bedrock Realms have Xbox Clubs (basically, a little group that players can use to communicate with each other on Xbox Live); you can see this yourself by using the Xbox app and looking at your own profile if you've joined a Realm, or by using the social feed in game, which is powered by clubs. Among other things, clubs keep a list of players who are on and who *were* on, so the bot can poll that as needed.
+- The "Realms" method relies on a [hidden little service](https://wiki.vg/Bedrock_Realms) that Bedrock Realms have, allowing anyone to get specific information about Realms if they know what they're doing. One piece of information we can get is a list of people online at any one moment, which the bot essentially constantly polls in order to generate its list.
+
+The "Clubs" method generally is more reliably than the "Realms" method, as the Realms method only tells us *who is online* (forcing the bot to poll it constantly) while the Clubs method tells us *who was online* too, meaning we can poll it less often to have reliable results.
+
+## Does this work on Bedrock servers? What about Java Edition Realms and servers?
+
+Nope. Neither of the methods listed above work with those. For servers (both editions), you can get away with plugins/mods; for Java Edition, there *is* a Java Realm service that someone could use if they're interested enough.
+
+## What about the Realm Bot?
+
+I'm referring to [this bot](https://realmbot.dev/), by the way.
+
+Anyways, that bot is great - it's a bot that can *massively* help out any Realm owners, and I won't deny that. In fact, it even has its own version of the `/online` command this bot has, which can be a little bit more accurate at times for technical reasons.
+
+However, the Realm Playerlist Bot is not a "remote Realms control" bot (unlike Realm Bot). As the name suggest, the Playerlist Bot is a *tracking* bot, meant to take care of the workload of tracking players for whatever reasons you need. The Realm Bot cannot do anything like this, and so you can treat this bot as a *companion* to it, not a competitor.
+
+I have doubts that the Realm Bot will be able to do what this bot does because of how complex it is. Regardless, use what you want to use, and there's no harm in having both.
+
+(As for *why* `/online` is less accurate than Realm Bot's `/realm players` - the Playerlist bot caches results for performance, while Realm Bot does a request each time the command is run. Note that the Playerlist requires one Xbox account to operate that you don't typically even have to see, while the Realm Bot requires you to link your account, which it'll then use for everything. Due to a number of technical reasons, this means if the Playerlist bot did a request each time the command was ran, it would have to process a *lot* more data than the Realm Bot does, which isn't ideal.)
+
+## Why isn't the bot public/available to be invited by everyone? Why is there a whole process to getting it?
+
+(*This, and every question until the "Technical" section, only apply to the public version of the bot hosted by Astrea49.*)
+
+Boring technical concerns, mainly:
+- I didn't know of a way of getting the data the bot needs to use per server in a way that was automated, or even possible for another person besides me to do, until recently. Even then, the method isn't perfect and I'm still testing things out.
+- Concerns over scalability. This bot uses a *lot* of dirty tricks to squeeze out the best performance it can get, but it needs to be constantly checked on to make sure nothing breaks. It's more stable than it was in the past, but suddenly tracking a bunch of new servers can throw it in a loop.
+
+It'll *likely* be more public in the (possibly far) future, though. Don't rely on it, per se, but it's something I eventually want to do.
+
+# Troubleshooting
+
+## Help! The playerlist isn't working!
+
+Well, this could be due to a number of reasons:
+- For the autorunner version: was anyone on the Realm during that time? If there was no one, then the bot will not autorun the list during that time.
+- Did you accidentally kick the account responsible for keeping track of the Realm? DM me and I can fix it!
+- Did it spit out an error? I'll already have the error and more information, so don't worry about that.
+
+## There's a user called "Account with XUID (insert numbers here)" on the list. Who's that?
+
+Well, that happens when the bot fails to convert what can essentially be called Xbox's IDs into its respective gamertag. Let me explain.
+
+You may have heard of a Discord ID - it's a bunch of numbers that represents a thing on Discord, like a user, a channel, or a role (we'll be focusing on users'. These numbers are useful because trying to use names means we can have conflicts - there's *definitely* more than one user named "Hawk" out there, after all. Instead of referring to a user by name, Discord tools (and Discord itself) refers to users by their ID, with their usernames basically being a thing only people see.
+
+A similar concept is present in Xbox Live, which is used a lot with Realms (and Bedrock Edition in general). "Gamertags" can be thought up as usernames here, and "XUID"s are like Discord IDs.
+
+The methods the bot uses to keep track of people gets the *XUIDs* of people. This isn't useful for most people, though, and so the bot has to find out what a person's gamertag is based off their XUID. While this resolving works *most* of the time, there are times where it fails, which is when this question comes into play.
+
+To reliably get the gamertag of the XUID shown, you can use `/gamertag-from-xuid`, which uses several (possibly slow) methods to make sure you actually get the gamertag.
+
+# Technical
+
+## Can I self-host this?
+
+...yes, but I can only wish you luck. The bot uses a *lot* of moving parts - it's my most complex bot in terms of *simply setting it up.* There isn't much room for simplification here, and it's best if you have a decent understanding at Python before trying this.
+
+As the `README` says, [this](https://github.com/OpenXbox/xbox-webapi-python) is a good place to start researching on how it all works. Everything the bot uses can be gotten for free in some way, shape, or form.
+
+Little support will be given for self-hosters. I *do* plan on making a guide on how to host it eventually though.
+
+## What programming language does this use?
+
+Python. It's slow, but I'm *very* familiar with it. It's my favorite commonly-used language, so that helps.
+
+Note that Python is *not* like Javascript, the most popular language for making small bots. There are some fundamental differences between them.
+
+## Why is this bot so complex?
+
+Funny enough, neither of the two methods the bot can use are really *that* complex. The Realms method is annoying for sure, since it's a bulk-only endpoint that only tells us who's online in a Realm, but the logic to make it work as a playerlist isn't anything really hard to understand - just keep a copy of the last minute's online list and compare it.
+
+What *is* hard, however, is turning the XUIDs from these methods into gamertags *at scale*. This is because:
+- The Xbox API *sucks.* It is *horribly* documented (literally anything about clubs is more or less hidden away, as obscure as it can be), and it throws a *lot* of errors even if you're doimg absolutely everything right. There's reasons why services like OpenXBL exists - it's legitimately so bad that *an API for an API* needs to exist.
+- This is compounded by the fact that `xbox-webapi-python` is almost absurdly complex. It is a *pain* to set up, and its folder structure makes me want to scream. *To be fair*, without it, I would have no way of authenticating the Xbox API, but still.
+- Going back to the gamertag issue, the bulk endpoint for getting people's profiles (which has their gamertags) *seems* like the perfect solution to everything, but it errors out if you request more than ~30 people at a time. This isn't enough for big realms, and so forces us to use a backup method using OpenXBL while we wait for the ratelimit caused by the request to go away (OpenXBL isn't ratelimited, from what I can tell). A lot of things had to be put together to make sure it uses both systems as effectively as possible when they are needed, and so the final result came to be.
+- Did I mention that the Xbox API just *fails* sometimes? Like, the bot sometimes gets a `200` status when requesting a gamertag without getting *any* data, and sometimes the Xbox API throws a `500` to keep you on your toes.
+- It should be noted that the bot actually *does* keep its own cache of XUID > gamertags just to hope it doesn't have to rely on the Xbox API except when needed. I purposely made it expire entries after 14 days so there isn't an outdated gamertag for too long, though.
+
+It also helps that there's a growing demand for more complex statical data to come from the bot. This requires usage of a database to do so, which just adds onto everything.

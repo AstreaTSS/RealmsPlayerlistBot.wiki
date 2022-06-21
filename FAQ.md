@@ -6,13 +6,13 @@ Well, like the `README` says: it's a bot that keeps a log of players who joined 
 
 ## How does it work?
 
-(For reference: the bot currently is *temporarily* using the "Realms" method due to a bug with the "Clubs" method. Microsoft needs to fix it so the list of players actually correctly shows who's online and offline.)
+(For reference: the bot uses both - the "Clubs" method for `/playerlist` and the autorunner for its stability, and "Realms" method for `/online` due to its accurateness.)
 
 Well:
 - The "Clubs" method uses the fact that all Bedrock Realms have Xbox Clubs (basically, a little group that players can use to communicate with each other on Xbox Live); you can see this yourself by using the Xbox app and looking at your own profile if you've joined a Realm, or by using the social feed in game, which is powered by clubs. Among other things, clubs keep a list of players who are on and who *were* on, so the bot can poll that as needed.
 - The "Realms" method relies on a [hidden little service](https://wiki.vg/Bedrock_Realms) that Bedrock Realms have, allowing anyone to get specific information about Realms if they know what they're doing. One piece of information we can get is a list of people online at any one moment, which the bot essentially constantly polls in order to generate its list.
 
-The "Clubs" method generally is more reliably than the "Realms" method, as the Realms method only tells us *who is online* (forcing the bot to poll it constantly) while the Clubs method tells us *who was online* too, meaning we can poll it less often to have reliable results.
+The "Clubs" method generally is more reliably than the "Realms" method, as the Realms method only tells us *who is online* (forcing the bot to poll it constantly) while the Clubs method tells us *who was online* too, meaning we can poll it less often to have reliable results. The "Clubs" method can lead to a few false positives, though.
 
 ## Does this work on Bedrock servers? What about Java Edition Realms and servers?
 

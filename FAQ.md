@@ -30,9 +30,15 @@ I have doubts that the Realm Bot will be able to do what this bot does because o
 
 (As for *why* `/online` is less accurate than Realm Bot's `/realm players` - the Playerlist bot caches results for performance, while Realm Bot does a request each time the command is run. Note that the Playerlist requires one Xbox account to operate that you don't typically even have to see, while the Realm Bot requires you to link your account, which it'll then use for everything. Due to a number of technical reasons, this means if the Playerlist bot did a request each time the command was ran, it would have to process a *lot* more data than the Realm Bot does, which isn't ideal.)
 
+## Why can't it track a Realm's chat?
+
+Sadly, this isn't *really* possible. In short, while there *is* a (somewhat) easy way of making a bot for *one single Realm/server combo* do it, it's more or less *impossible* to make it work with multiple outside of literally making a new Xbox account per Realm.
+
+The Playerlist Bot focuses on being able to support multiple servers/Realms, so it isn't happening.
+
 ## Why isn't the bot public/available to be invited by everyone? Why is there a whole process to getting it?
 
-(*This, and every question until the "Technical" section, only apply to the public version of the bot hosted by Astrea49.*)
+(*This only applies to the public version of the bot hosted by Astrea49.*)
 
 Boring technical concerns, mainly:
 - I didn't know of a way of getting the data the bot needs to use per server in a way that was automated, or even possible for another person besides me to do, until recently. Even then, the method isn't perfect and I'm still testing things out.
@@ -46,8 +52,8 @@ It'll *likely* be more public in the (possibly far) future, though. Don't rely o
 
 Well, this could be due to a number of reasons:
 - For the autorunner version: was anyone on the Realm during that time? If there was no one, then the bot will not autorun the list during that time.
-- Did you accidentally kick the account responsible for keeping track of the Realm? DM me and I can fix it!
-- Did it spit out an error? I'll already have the error and more information, so don't worry about that.
+- Did you accidentally kick the account responsible for keeping track of the Realm? DM me and I can fix it if it's my hosted version!
+- Did it spit out an error? I'll (or whoever is running the instance of your bot) already have the error and more information, so don't worry about that.
 
 ## There's a user called "Account with XUID (insert numbers here)" on the list. Who's that?
 

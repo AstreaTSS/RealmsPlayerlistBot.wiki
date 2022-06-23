@@ -32,7 +32,7 @@ I have doubts that the Realm Bot will be able to do what this bot does because o
 
 ## Why can't it track a Realm's chat?
 
-Sadly, because it isn't *really* possible. In short, while there *is* a (somewhat) easy way of making a bot for *one single Realm/server combo* do it, it's more or less *impossible* to make it work with multiple outside of literally making a new Xbox account per Realm.
+Sadly, because it isn't *really* possible. In short, while there *is* a (somewhat) easy way of making a bot for *one single Realm-to-Discord server combination* do it, it's more or less *impossible* to make it work with multiple combinations outside of literally making a new Xbox account per Realm. Each account would only be able to track one Realm's chat at a time.
 
 The Playerlist Bot focuses on being able to support multiple servers/Realms, so it isn't happening.
 

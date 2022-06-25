@@ -6,13 +6,11 @@ Well, like the `README` says: it's a bot that keeps a log of players who joined 
 
 ## How does it work?
 
-(For reference: the bot uses both - the "Clubs" method for `/playerlist` and the autorunner for its stability, and "Realms" method for `/online` due to its accurateness.)
-
-Well:
-- The "Clubs" method uses the fact that all Bedrock Realms have Xbox Clubs (basically, a little group that players can use to communicate with each other on Xbox Live); you can see this yourself by using the Xbox app and looking at your own profile if you've joined a Realm, or by using the social feed in game, which is powered by clubs. Among other things, clubs keep a list of players who are on and who *were* on, so the bot can poll that as needed.
+There are two "methods" to keep in mind. Why am I talking about these? Well, you'll see, but:
 - The "Realms" method relies on a [hidden little service](https://wiki.vg/Bedrock_Realms) that Bedrock Realms have, allowing anyone to get specific information about Realms if they know what they're doing. One piece of information we can get is a list of people online at any one moment, which the bot essentially constantly polls in order to generate its list.
+- The "Clubs" method uses the fact that all Bedrock Realms have Xbox Clubs (basically, a little group that players can use to communicate with each other on Xbox Live); you can see this yourself by using the Xbox app and looking at your own profile if you've joined a Realm, or by using the social feed in game, which is powered by clubs. Among other things, clubs keep a list of players who are on and who *were* on, so the bot can poll that as needed.
 
-The "Clubs" method generally is more reliably than the "Realms" method, as the Realms method only tells us *who is online* (forcing the bot to poll it constantly) while the Clubs method tells us *who was online* too, meaning we can poll it less often to have reliable results. The "Clubs" method can lead to a few false positives, though.
+While being set up, the bot will uses the "Clubs" method in order to get past data from before it joined the Realm. After being set up, it uses the "Realms" method to continually poll data from there. While I would *like* to use the "Clubs" method for every part, the method doesn't like to be abused, and so I can't exactly poll 50+ clubs for the playerlist at once for the version that runs every hour - who would have thought 😅. 
 
 ## Does this work on Bedrock servers? What about Java Edition Realms and servers?
 

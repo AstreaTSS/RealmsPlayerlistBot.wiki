@@ -74,7 +74,7 @@ Pursuant to various jurisdictions, you have the right to request a machine-reada
 
 Should you wish to enforce one of these rights, please email us send a private message to any developer mentioned on our [Discord server](https://discord.gg/NSdetwGjpK) - we will strive to respond to your request within 30 days.
 
-# Children's Privacy
+## Children's Privacy
 
 Our Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. If we become aware that we have collected personal data from anyone under the age of 13 without verification of parental consent, we take steps to remove that information from our servers.
 

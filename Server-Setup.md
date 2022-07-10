@@ -1,0 +1,14 @@
+# Server Setup
+
+Setting up the bot is easy. You'll just need:
+- A Discord server.
+- The Realm code. If you don't have one for your Realm, you'll need one at least temporarily.
+- If you wish to have the auto-ran playerlist, then you'll need a channel where the bot can send that information to ready.
+
+## Steps
+1. Invite the bot to your Discord server. If you're using the version hosted by me/Astrea49, just [use this link to do so.](https://discord.com/api/oauth2/authorize?client_id=725483868777611275&permissions=309238025280&scope=applications.commands%20bot)
+2. If you want the auto-ran playerlist, make sure the bot is able to read and send messages to the channel at this point.
+3. Use `/config link-realm` to link your Realm to the server via the Realm code.
+4. If you want the auto-ran playerlist, make sure the bot is able to read and send messages to the channel, then use `/config set-playerlist-channel`.
+
+And that's it! If you got no errors, then you're all set. If you do, please follow the instructions they provide.

@@ -34,16 +34,6 @@ Sadly, because it isn't *really* possible. In short, while there *is* a (somewha
 
 The Playerlist Bot focuses on being able to support multiple servers/Realms, so it isn't happening.
 
-## Why isn't the bot public/available to be invited by everyone? Why is there a whole process to getting it?
-
-(*This only applies to the public version of the bot hosted by Astrea49.*)
-
-Boring technical concerns, mainly:
-- I didn't know of a way of getting the data the bot needs to use per server in a way that was automated, or even possible for another person besides me to do, until recently. Even then, the method isn't perfect and I'm still testing things out.
-- Concerns over scalability. This bot uses a *lot* of dirty tricks to squeeze out the best performance it can get, but it needs to be constantly checked on to make sure nothing breaks. It's more stable than it was in the past, but suddenly tracking a bunch of new servers can throw it in a loop.
-
-It'll *likely* be more public in the (possibly far) future, though. Don't rely on it, per se, but it's something I eventually want to do.
-
 # Troubleshooting
 
 ## Help! The playerlist/online comamnd isn't working!

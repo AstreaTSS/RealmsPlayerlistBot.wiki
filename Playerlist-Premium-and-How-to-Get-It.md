@@ -41,6 +41,6 @@ Anyways:
 
 4. Wait for Astrea/me to respond and give you a code. **Save this code somewhere safe.** Also note that this code is tied to you *specifically*, and only you can use it.
 
-5. On the server you want to enable Premium in, use the command `/redeem-premium` and input the code you got. If it all works, the bot should tell you it was a success. Just note *you cannot undo this action, and will permanently use one of your two uses.*
+5. On the server you want to enable Premium in, use the command `/premium redeem` and input the code you got. If it all works, the bot should tell you it was a success. Just note *you cannot undo this action, and will permanently use one of your two uses.*
 
 And you're done! Some Premium features may still need to be enabled afterwards - for example, the live playerlist needs to be enabled by `/config live-playerlist` before it'll start working. You can check that you still have Premium by using `/config info`.

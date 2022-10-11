@@ -44,3 +44,5 @@ Anyways:
 5. On the server you want to enable Premium in, use the command `/premium redeem` and input the code you got. If it all works, the bot should tell you it was a success. Just note *you cannot undo this action, and will permanently use one of your two uses.*
 
 And you're done! Some Premium features may still need to be enabled afterwards - for example, the live playerlist needs to be enabled by `/config live-playerlist` before it'll start working. You can check that you still have Premium by using `/config info`.
+
+Also, if you ever leave "Astrea's Galaxy", you'll lose Premium immediately. Sorry, just a limitation with how I verify you're still subscribed to the membership tier.

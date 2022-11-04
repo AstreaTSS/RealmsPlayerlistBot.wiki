@@ -1,7 +1,7 @@
 
 # Privacy Policy
 
-*Last updated: 06/25/2022 (MM/DD/YYYY).*
+*Last updated: 11/04/2022 (MM/DD/YYYY).*
 
 This document contains the privacy policy and agreement you accept when adding the below mentioned Bot to a server, or use them as a member of a Server. This document does not supersede any of the terms laid out by Discord.
 
@@ -72,7 +72,7 @@ The Bot uses Xbox Services in order to track Players on Realms. This data is sto
 
 Pursuant to various jurisdictions, you have the right to request a machine-readable copy of your data for portability's sake and the right to have your data deleted from the Service.
 
-Should you wish to enforce one of these rights, please email us send a private message to any developer mentioned on our [Discord server](https://discord.gg/NSdetwGjpK) - we will strive to respond to your request within 30 days.
+Should you wish to enforce one of these rights, please send a private message to any developer mentioned on our [Discord server](https://discord.gg/NSdetwGjpK) - we will strive to respond to your request within 30 days.
 
 ## Children's Privacy
 

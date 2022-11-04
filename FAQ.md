@@ -18,7 +18,7 @@ Nope. Neither of the methods listed above work with those. For servers (both edi
 
 ## What about the Realm Bot?
 
-I'm referring to [this bot](https://realmbot.dev/), by the way.
+I'm referring to [this bot](https://realmbot.dev/), by the way. We're officially partnered with them too, check them out!
 
 Anyways, that bot is great - it's a bot that can *massively* help out any Realm owners, and I won't deny that. In fact, it even has its own version of the `/online` command this bot has, which can be a little bit more accurate at times for technical reasons.
 
@@ -33,6 +33,8 @@ I have doubts that the Realm Bot will be able to do what this bot does because o
 Sadly, because it isn't *really* possible. In short, while there *is* a (somewhat) easy way of making a bot for *one single Realm-to-Discord server combination* do it, it's more or less *impossible* to make it work with multiple combinations outside of literally making a new Xbox account per Realm. Each account would only be able to track one Realm's chat at a time.
 
 The Playerlist Bot focuses on being able to support multiple servers/Realms, so it isn't happening.
+
+The [Realm Bot](https://realmbot.dev/) does offer this feature in its premium version. No idea about the technical details for how it works, but it requires a space to be taken for a dummy account anyways, so it still isn't happening here. The Playerlist Bot is not even supposed to touch the Realm, beyond reading the playerlist.
 
 # Troubleshooting
 
@@ -67,7 +69,7 @@ Little support will be given for self-hosters. I *do* plan on making a guide on 
 
 ## What programming language does this use?
 
-Python. It's slow, but I'm *very* familiar with it. It's my favorite commonly-used language, so that helps.
+Python. It's slow (though there a lot of tricks to make it faster), but I'm *very* familiar with it. It's my favorite commonly-used language, so that helps.
 
 Note that Python is *not* like Javascript, the most popular language for making small bots. There are some fundamental differences between them.
 

@@ -1,7 +1,7 @@
 
 # Privacy Policy
 
-*Last updated: 11/04/2022 (MM/DD/YYYY).*
+*Last updated: 01/05/2022 (MM/DD/YYYY).*
 
 This document contains the privacy policy and agreement you accept when adding the below mentioned Bot to a server, or use them as a member of a Server. This document does not supersede any of the terms laid out by Discord.
 
@@ -65,8 +65,8 @@ The Bot stores information relating to a Server's configuration. This informatio
 #### Gamertags
 The Bot uses Redis/a cache in order to store a link between "XUID", the way Xbox Services denotes its Users, and a "Gamertag", a human-friendly way of referring to said User. Entries are automatically deleted after 14 days.
 
-#### Realm-Players Activity
-The Bot uses Xbox Services in order to track Players on Realms. This data is stored for around a day from when a Player is last on a Realm tracked by the Bot.
+#### Realm Player Session Activity
+The Bot uses Xbox Services in order to track Players on Realms, and stores it per each "session" - each time the Player is on the Realm. This data is deleted after 31 days, or when the last Server tracking the Realm removes the bot.
 
 ## Your Rights to Your Data
 
@@ -76,7 +76,7 @@ Should you wish to enforce one of these rights, please send a private message to
 
 ## Children's Privacy
 
-Our Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. If we become aware that we have collected personal data from anyone under the age of 13 without verification of parental consent, we take steps to remove that information from our servers.
+Our Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. If we become aware that we have collected personal data from anyone under the age of 13 without verification of parental consent, we will take steps to remove that information from our servers.
 
 ## Feedback
 

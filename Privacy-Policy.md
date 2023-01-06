@@ -15,7 +15,7 @@ This document contains the privacy policy and agreement you accept when adding t
 -   **Bot** – An automated user on Discord denominated by the "BOT" tag.
 -   **Xbox Service** - the specific service hosted by Microsoft for their gaming content.
 -   **Minecraft** - An open-world sandbox game - more specifically, this refers to what is commonly referred to as the "Bedrock Edition."
--   **Player** - An account using Xbox Services, including playing Minecraft.
+-   **Player** - An account using Xbox Services, including those made to play Minecraft online.
 -   **Realm** - Minecraft Realms, a service hosted by Minecraft to allow multiple Players to play together.
 -   **Associated Service** – A service hosted outside Discord to offer additional functionality to a Bot.
 
@@ -66,7 +66,7 @@ The Bot stores information relating to a Server's configuration. This informatio
 The Bot uses Redis/a cache in order to store a link between "XUID", the way Xbox Services denotes its Users, and a "Gamertag", a human-friendly way of referring to said User. Entries are automatically deleted after 14 days.
 
 #### Realm Player Session Activity
-The Bot uses Xbox Services in order to track Players on Realms, and stores it per each "session" - each time the Player is on the Realm. This data is deleted after 31 days, or when the last Server tracking the Realm removes the bot.
+The Bot uses Xbox Services in order to track Players on Realms, and stores it per each session - a period of time where a Player was on a Realm. This data is deleted after 31 days after the Player left the Realm for that session, or when the last Server tracking the Realm removes the bot.
 
 ## Your Rights to Your Data
 

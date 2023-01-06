@@ -1,4 +1,4 @@
-*Note: this information largely applies to the version run by Astrea49/me.*
+*Note: this information largely applies to the version run by AstreaTSS/me.*
 
 ## Information
 

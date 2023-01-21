@@ -8,7 +8,7 @@ Setting up the bot is easy. You'll just need:
 ## Steps
 1. Invite the bot to your Discord server. If you're using the version hosted by me/AstreaTSS, just [use this link to do so.](https://sh.astrea.cc/inviteplayerlist)
 2. Use `/config link-realm` to link your Realm to the server via the Realm code. Make sure to fill in the option for the Realm code!
-3. If you want the auto-ran playerlist, make sure the bot is able to read and send messages to the channel, then use `/config playerlist-channel`. Once again, make sure to fill in the option for the channel.
+3. If you want the auto-ran playerlist, make sure the bot is able to read and send messages to the channel, then use `/config playerlist-channel`. Once again, make sure to fill in the option for the channel (don't set `unset`!).
 
 And that's it! If you got no errors, then you're all set. If you do, please follow the instructions they provide.
 

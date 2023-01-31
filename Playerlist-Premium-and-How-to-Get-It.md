@@ -6,17 +6,31 @@ Hey! **Realms Playerlist Premium** is a monthly purchase you can make in order t
 
 ### Features
 
-#### Live Playerlist
+### Live Playerlist
 
-There's only one feature right now, but it's probably the one most demanded for - a **live playerlist**! Basically, instead of making the bot send a summary of people on every hour, a live playerlist shows who joined and left a Realm every minute, basically making it a live join/leave logger.
+Instead of making the bot send a summary of people on every hour, a **live playerlist** shows who joined and left a Realm every minute, basically making it a live join/leave logger.
 
 It looks something like this (minus the obvious censoring):
 
-![A preview on how the live playerlist looks like.](https://user-images.githubusercontent.com/25420078/194965554-7e0b15a4-2186-4797-bd1d-9645c1caee79.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25420078/194965554-7e0b15a4-2186-4797-bd1d-9645c1caee79.png" alt="Preview on how the live playerlist looks like." height=420/>
+</p>
 
 This has a variety of uses, from statistical to moderation - it's really up to you what you do with this information. I know of one Realm owner who uses it both to narrow down subjects to a precise degree while also tracking active Realm times. Using Discord's search functionality (heavily suggest looking into that if you haven't use it, by the way), the possibilities are near endless.
 
 Of course, this is more spammy than the summary given every hour, and also *replaces the autorunner version entirely.* The `/playerlist` command will still be available to you, though, and the benefits most likely outweigh the downsides for you.
+
+### Graphs
+
+Currently a beta feature, but you can make cool graphs about your Realm and its users:
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/775915758588657664/1070079780365541417/cCdpwPq.webp" alt="Preview on how the graphs can looks like." width=550/>
+</p>
+
+There are a variety of options to chose from, from the graph up above to a day-to-day breakdown. The data isn't 100% accurate, but you can use it to observe patterns... or just show it off for fun.
+
+Free users will get a limited form of these once the command goes out of beta, though you won't be able to go back as far as the premium version.
 
 ## How to Get Playerlist Premium
 

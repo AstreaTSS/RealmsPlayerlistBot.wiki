@@ -43,7 +43,9 @@ You'll need:
 
 Anyways:
 
-1. Head over to [my Ko-Fi page](https://ko-fi.com/astreatss) and where it says "Support Astrea49", you should see options to do either a one-time purchase or for a membership. Click on the membership tag, and proceed to join the "Realms Playerlist Premium" tier, setting up your payment and all.
+1. Head over to [my Ko-Fi page](https://ko-fi.com/astreatss) and where it says "Support Astrea49", you should see options to do either a one-time purchase or for a membership. Click on the membership tag, and proceed to join the "Realms Playerlist Premium" tier, setting up your payment source and all.
+    - Note that I have very little control over payments - if it doesn't get accepted by either PayPal or the card method (which is powered by Stripe), then I can't do anything.
+    - I do *not* accept alternative modes of payment. Makes things a lot simplier for me.
 
 2. Link your Discord account with Ko-Fi and join the "Astrea's Galaxy" Discord server. Annoyingly, Ko-Fi doesn't give me a good way of seeing how this step works, so bear with me and [consult this article as necessary](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-Do-I-Join-a-Creator-s-Discord-Server-).
     - You do need to make a Ko-Fi account to do all of this - if you don't have one and your purchase Premium, you should get an email that'll allow you to create an account.

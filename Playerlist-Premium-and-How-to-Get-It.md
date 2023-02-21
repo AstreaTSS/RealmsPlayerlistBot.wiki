@@ -20,17 +20,9 @@ This has a variety of uses, from statistical to moderation - it's really up to y
 
 Of course, this is more spammy than the summary given every hour, and also *replaces the autorunner version entirely.* The `/playerlist` command will still be available to you, though, and the benefits most likely outweigh the downsides for you.
 
-### Graphs
+### More Options For Graphs
 
-Currently a beta feature, but you can make cool graphs about your Realm and its users:
-
-<p align="center">
-  <img src="https://cdn.discordapp.com/attachments/775915758588657664/1070079780365541417/cCdpwPq.webp" alt="Preview on how the graphs can looks like." width=550/>
-</p>
-
-There are a variety of options to chose from, from the graph up above to a day-to-day breakdown. The data isn't 100% accurate, but you can use it to observe patterns... or just show it off for fun.
-
-Free users will get a limited form of these once the command goes out of beta, though you won't be able to go back as far as the premium version.
+Free users have a limited period of how far they can go back in terms of the data graphed, and have limited options on how it can be graphs. With Premium, users can go back 30 days and graph in a variety of ways.
 
 ## How to Get Playerlist Premium
 

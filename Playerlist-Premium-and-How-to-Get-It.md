@@ -43,7 +43,7 @@ You'll need:
 
 Anyways:
 
-1. Head over to [my Ko-Fi page](https://ko-fi.com/astreatss) and where it says "Support Astrea49", you should see options to do either a one-time purchase or for a membership. Click on the membership tag, and proceed to join the "Realms Playerlist Premium" tier, setting up your payment source and all.
+1. Head over to [my Ko-Fi page](https://ko-fi.com/astreatss) and where it says "Support Astrea", you should see options to do either a one-time purchase or for a membership. Click on the membership tag, and proceed to join the "Realms Playerlist Premium" tier, setting up your payment source and all.
     - Note that I have very little control over payments - if it doesn't get accepted by either PayPal or the card method (which is powered by Stripe), then I can't do anything.
     - I do *not* accept alternative modes of payment. Makes things a lot simplier for me.
 
